@@ -159,6 +159,14 @@ body{font-family:Arial,"Helvetica Neue",sans-serif}
 
 /* Studio visual: show the entire tool, including the battery and drill bit. */
 .industrial-stage{background:#171a1d;border-color:#424950;box-shadow:0 18px 48px #0004}.hero-creative{object-fit:contain;object-position:center;background:#171a1d}.industrial-stage .stage-label{z-index:3;left:12px;top:12px;font-size:9px}.industrial-stage .stage-caption{font-size:10px}
+
+/* Studio kit illustration: crop away the baked-in title and simulated button. */
+.feature-kit-creative{position:absolute;inset:20% 3% 11%;display:flex;justify-content:center;align-items:center;overflow:hidden;pointer-events:none}
+.feature-kit-creative img{display:block;position:absolute;width:120%;max-width:none;height:auto;left:-10%;top:50%;transform:translateY(-52.5%);object-fit:contain}
+.feature-image.kit-creative-ready{background:#eef1f6}
+.feature-image.kit-creative-ready .feature-kit{display:none}
+.feature-image.kit-creative-ready .feature-photo-btn{z-index:4}
+@media(max-width:600px){.feature-kit-creative{inset:21% 3% 13%}}
 </style>
   
 </head>
@@ -217,7 +225,7 @@ body{font-family:Arial,"Helvetica Neue",sans-serif}
 
     <section class="value-band" id="why"><div class="container"><div class="eyebrow light"><span class="eyebrow-line"></span> ПОЧЕМУ STEM</div><div class="value-grid"><div><span class="value-index">01</span><div class="value-icon">↗</div><h3>Для реальных задач</h3><p>Показываем понятные сценарии применения, а не обещаем лишнего.</p></div><div><span class="value-index">02</span><div class="value-icon">◎</div><h3>Без переплаты</h3><p>Ставим практичность и разумную стоимость в основу выбора.</p></div><div><span class="value-index">03</span><div class="value-icon">✳</div><h3>Всё необходимое</h3><p>Понятная комплектация и подробная информация о товаре.</p></div><div><span class="value-index">04</span><div class="value-icon">＋</div><h3>Мы на связи</h3><p>Развиваем инструкции и поддержку до и после покупки.</p></div></div></div></section>
 
-    <section class="section feature" id="product"><div class="container feature-grid"><div class="feature-image"><div class="kit-label"><strong>Комплект MG 555</strong><span>Фактическое фото</span></div><img class="feature-kit" src="assets/mg555-kit.svg" alt="Реальный комплект инструмента в открытом кейсе"><button class="photo-cta feature-photo-btn" id="feature-photo-button" type="button">Фото комплекта →</button></div><div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ЧТО ВХОДИТ В КОМПЛЕКТ</div><h2>Всё необходимое<br><span>в одном кейсе.</span></h2><p>Шуруповёрт, сменные аккумуляторы, зарядное устройство и оснастка для различных бытовых задач. Комплект удобно хранить и переносить.</p><div class="feature-stats"><div><strong>50 <small>Н·м</small></strong><span>заявленный момент</span></div><div><strong>1680</strong><span>заявленные об/мин</span></div><div><strong>2 <small>шт.</small></strong><span>аккумулятора</span></div></div><div class="kit-checklist"><span>✓ Шуруповёрт</span><span>✓ 2 аккумулятора</span><span>✓ Зарядное устройство</span><span>✓ Биты и свёрла</span><span>✓ Гибкий удлинитель</span><span>✓ Кейс</span></div><button class="button button-primary" id="feature-details-button">Все характеристики <span>↗</span></button><p class="microcopy">Инструмент предназначен для задач, подходящих его подтверждённым характеристикам. Проверяйте материал и оснастку перед работой.</p></div></div></section>
+    <section class="section feature" id="product"><div class="container feature-grid"><div class="feature-image"><div class="kit-label"><strong>Комплект MG 555</strong><span id="kit-visual-label">Фактическое фото</span></div><img class="feature-kit" src="assets/mg555-kit.svg" alt="Реальный комплект инструмента в открытом кейсе"><div class="feature-kit-creative" id="feature-kit-creative" hidden><img id="kit-creative-img" alt="Рекламная визуализация комплекта MG 555: инструмент, два аккумулятора, зарядка и оснастка"></div><button class="photo-cta feature-photo-btn" id="feature-photo-button" type="button">Фото комплекта →</button></div><div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ЧТО ВХОДИТ В КОМПЛЕКТ</div><h2>Всё необходимое<br><span>в одном кейсе.</span></h2><p>Шуруповёрт, сменные аккумуляторы, зарядное устройство и оснастка для различных бытовых задач. Комплект удобно хранить и переносить.</p><div class="feature-stats"><div><strong>50 <small>Н·м</small></strong><span>заявленный момент</span></div><div><strong>1680</strong><span>заявленные об/мин</span></div><div><strong>2 <small>шт.</small></strong><span>аккумулятора</span></div></div><div class="kit-checklist"><span>✓ Шуруповёрт</span><span>✓ 2 аккумулятора</span><span>✓ Зарядное устройство</span><span>✓ Биты и свёрла</span><span>✓ Гибкий удлинитель</span><span>✓ Кейс</span></div><button class="button button-primary" id="feature-details-button">Все характеристики <span>↗</span></button><p class="microcopy">Инструмент предназначен для задач, подходящих его подтверждённым характеристикам. Проверяйте материал и оснастку перед работой.</p></div></div></section>
 
     <section class="section practical-faq" id="faq"><div class="container"><div class="section-heading"><div><div class="eyebrow">ПЕРЕД ПОКУПКОЙ</div><h2>Частые вопросы</h2></div></div><div class="faq-items"><details><summary>Что входит в комплект?</summary><p>Шуруповёрт, два аккумулятора, зарядное устройство, кейс, биты, свёрла, торцевые головки и гибкий удлинитель.</p></details><details><summary>Для каких задач подходит MG 555?</summary><p>Для сборки мебели, крепежа и небольших бытовых работ с подходящей оснасткой. Профессиональные нагрузки и возможности сверления конкретных материалов необходимо уточнить по инструкции.</p></details><details><summary>Когда товар можно будет заказать?</summary><p>Продажи пока приостановлены, ожидается новая партия. Плановая цена — 8 500 ₸. Актуальную информацию о наличии можно уточнить в Instagram STEM.</p></details><details><summary>Как узнать условия доставки и гарантии?</summary><p>Условия прямой продажи, доставки и обслуживания пока готовятся. До оформления покупки они должны быть согласованы с продавцом.</p></details></div></div></section><section class="reviews-section"><div class="container reviews-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> ОПЫТ ПЕРВЫХ ПОКУПАТЕЛЕЙ</div><h2>Отзывы <span>покупателей</span></h2><p>Исторические показатели продаж и рейтинга MG 555 на Kaspi. Мы используем обратную связь, чтобы улучшать качество продукции и обслуживание.</p></div><div class="review-metrics"><div><strong>79</strong><span>проданных единиц</span></div><div><strong>4,9 <small>★</small></strong><span>исторический рейтинг Kaspi</span></div><div><strong>39</strong><span>отзывов на момент фиксации</span></div></div></div></section>
 
@@ -525,5 +533,13 @@ tryNext();
 })();
 </script>
 
-</body>
+<script>
+(function(){
+const frame=document.getElementById("feature-kit-creative"),img=document.getElementById("kit-creative-img"),label=document.getElementById("kit-visual-label");
+const candidates=["stem-kit-v2.png","stem-kit-v2.jpg","a_clean_modern_product_showcase_graphic_rounded.png","assets/stem-kit-v2.png"];
+let pos=0;
+function next(){if(pos>=candidates.length)return;const source=candidates[pos++],probe=new Image();probe.onload=()=>{img.src=source;frame.hidden=false;frame.parentElement.classList.add("kit-creative-ready");label.textContent="Визуализация комплектации";};probe.onerror=next;probe.src=source;}
+next();
+})();
+</script></body>
 </html>

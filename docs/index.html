@@ -47,6 +47,78 @@
 .gallery-caption{color:#b8c8db;text-align:center;font-size:12px;margin:0}
 @media(max-width:720px){.hero-copy h1{font-size:40px}.hero-price>strong{font-size:30px}.hero-photo-frame{inset:6px 22px 26px}.hero-visual.has-real-photo .real-photo-note{bottom:35px;right:30px}.modal-gallery #gallery-main{height:235px}}
 
+
+/* STEM Store: photographic merchandising, version 3 */
+[hidden]{display:none!important}
+body{font-family:Arial,"Helvetica Neue",sans-serif;color:#15283d}
+.hero{background:linear-gradient(120deg,#071c32,#12385a 83%,#0b2746);min-height:0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:48px;align-items:center;min-height:560px;padding-top:42px;padding-bottom:42px}
+.hero-copy{padding:10px 0 15px;max-width:580px}
+.hero-copy h1{font-size:clamp(41px,4.7vw,68px);letter-spacing:-.045em;line-height:1.04;margin:18px 0 20px}
+.hero-lead{font-size:17px;line-height:1.55;color:#d0deed;max-width:490px}
+.hero-spec-row{display:flex;gap:0;margin:22px 0 12px;flex-wrap:wrap}
+.hero-spec-row span{display:flex;flex-direction:column;gap:5px;font-size:11px;color:#b2c7dd;padding:0 20px;border-left:1px solid #54708a}
+.hero-spec-row span:first-child{padding-left:0;border:0}
+.hero-spec-row b{font-size:24px;line-height:1.15;color:white}
+.hero-price{margin:24px 0 0;gap:17px}.hero-price>strong{font-size:38px}
+.hero-mini-proof{margin-top:28px}.hero-buttons{margin-top:22px}
+.hero-scroll{display:none}
+.hero-visual{min-height:470px;height:auto;align-self:stretch;position:relative;display:flex;align-items:center;justify-content:center}
+.product-stage{isolation:isolate;position:relative;width:100%;height:475px;overflow:hidden;border-radius:18px;background:radial-gradient(ellipse at 54% 33%,#ffffff 0%,#f2f7fb 48%,#c8d9e8 100%);border:1px solid #e1ebf3;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+.stage-kicker{position:absolute;left:24px;right:24px;top:21px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;letter-spacing:.13em;font-weight:700;color:#657a91;z-index:3}
+.stage-kicker span:first-child{color:#153a5e;font-size:13px;letter-spacing:.04em}
+.stage-floor{position:absolute;left:8%;top:69%;width:70%;height:10%;background:radial-gradient(ellipse,#20384e45,transparent 70%);filter:blur(9px)}
+.stage-drill{position:absolute;z-index:1;left:0;top:3%;width:90%;height:82%;object-fit:contain;filter:drop-shadow(8px 15px 13px rgba(20,39,54,.20));transform:rotate(-3deg)}
+.stage-kit{position:absolute;z-index:2;right:16px;bottom:18px;width:43%;padding:12px 10px;background:#fff;border:1px solid #d7e3ed;border-radius:12px;box-shadow:0 8px 24px #203a5920;display:flex;flex-direction:column;align-items:center;gap:3px}
+.stage-kit img{width:100%;height:112px;object-fit:contain;filter:drop-shadow(2px 5px 4px #20374a24)}
+.stage-kit div{width:100%;padding:0 3px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.stage-kit b{font-size:13px;color:#162e47}.stage-kit span{font-size:10px;color:#687e91}
+.stage-caption{position:absolute;left:21px;bottom:19px;color:#5f7287;font-size:10px}
+.store-strip{background:#fff;border-bottom:1px solid #e1e9f0}
+.store-strip-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:25px;padding-bottom:25px}
+.store-strip-inner>div{display:flex;align-items:center;gap:11px;border-right:1px solid #e2e8ee;padding-right:10px}
+.store-strip-inner>div:last-child{border:0}.strip-icon{width:39px;height:39px;border-radius:9px;background:#edf5fd;display:grid;place-items:center;color:#1976c9;font-size:21px;flex-shrink:0}
+.store-strip-inner strong{display:block;font-size:14px;color:#18324d}
+.store-strip-inner small{display:block;margin-top:5px;font-size:11px;color:#667b8e;line-height:1.35}
+.store-strip-inner a{color:#1766a8;text-decoration:underline}
+.catalog{padding-top:55px;padding-bottom:60px}.section-heading h2{font-size:clamp(28px,3vw,43px)}
+.product-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,1fr);gap:22px;align-items:stretch}
+.product-card{border:1px solid #d6e0ea;border-radius:13px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:310px;background:#fff;box-shadow:0 4px 16px #22394e08}
+.product-media{height:auto;min-height:310px;position:relative;isolation:isolate;background:linear-gradient(155deg,#f8fafc,#eaf1f7);border-right:1px solid #e2eaf1}
+.product-badge{z-index:3;font-size:10px;padding:7px 8px;max-width:90%;background:#e7f0fa;color:#335779;border:1px solid #d2e2f3}
+.catalog-drill{position:absolute;left:0;top:12%;height:67%;width:100%;object-fit:contain;filter:drop-shadow(5px 7px 7px #18314723)}
+.catalog-kit{position:absolute;right:6%;bottom:5%;height:34%;width:60%;object-fit:contain;filter:drop-shadow(3px 6px 4px #18314728)}
+.photo-cta{position:absolute;left:12px;bottom:11px;z-index:5;padding:7px 10px;border:1px solid #d2deea;border-radius:7px;background:#fff;color:#174a75;font-size:11px;font-weight:700;cursor:pointer}
+.photo-cta:hover{background:#e9f4ff}
+.product-details{padding:24px 22px;display:flex;flex-direction:column;justify-content:center}
+.product-details h3{font-size:23px;line-height:1.2}
+.product-details p{font-size:14px;line-height:1.45;color:#64748b}
+.product-bottom{flex-direction:column;align-items:stretch;gap:12px}
+.price-block strong{font-size:30px}.price-block small{font-size:11px}
+.product-bottom .button{font-size:14px;padding:13px}
+.catalog-coming{min-height:0;display:flex;justify-content:center;background:#f2f6fa;border:1px solid #dfe7ef;border-radius:13px;padding:30px;color:#17334c;box-shadow:none}
+.catalog-coming:before{display:none}.catalog-coming h3{font-size:26px;line-height:1.17;margin:12px 0}.catalog-coming p{font-size:14px;color:#60758a;line-height:1.55}
+.catalog-coming .coming-label{color:#236ca6;font-size:10px}.help-uses{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 22px}
+.help-uses span{font-size:11px;padding:7px 9px;background:white;border:1px solid #d7e3ef;border-radius:6px;color:#355575}
+.catalog-coming a{color:#176ac3;font-size:14px;margin-top:8px;font-weight:700;text-decoration:none}
+.catalog-coming .help-secondary{font-size:12px;color:#60758a}
+.value-band{padding:36px 0}.value-grid{gap:15px}.value-grid>div{padding-top:12px;padding-bottom:12px}
+.feature{padding:60px 0}.feature-grid{align-items:center;gap:34px}.feature-image{min-height:430px;position:relative;isolation:isolate;border:1px solid #dce6ef;border-radius:15px;background:radial-gradient(ellipse at 50% 35%,#fff,#e9f0f7)}
+.kit-label{position:absolute;z-index:1;left:23px;top:22px;display:flex;flex-direction:column;gap:3px}
+.kit-label strong{font-size:24px;color:#193c5d}.kit-label span{font-size:12px;color:#718499}
+.feature-kit{position:absolute;inset:14% 3% 8%;width:94%;height:78%;object-fit:contain;filter:drop-shadow(7px 12px 9px #203d5524)}
+.feature-photo-btn{left:21px;bottom:20px}.feature-copy h2{font-size:clamp(31px,3.4vw,46px)}
+.feature-copy p{font-size:15px;line-height:1.6}.kit-checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin:22px 0;font-size:13px;color:#294661}
+.modal-product-media{background:linear-gradient(150deg,#fff,#e9f1f8);color:#274460}
+.modal-gallery{width:100%;padding:15px}.modal-gallery #gallery-main{width:100%;height:320px;object-fit:contain;background:#fff;border-radius:10px;border:1px solid #dce5ee}
+.gallery-thumbs{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-top:5px}
+.gallery-thumbs button{background:white;border:1px solid #ccd9e5;border-radius:6px;width:54px;height:54px;padding:3px;cursor:pointer;overflow:hidden}
+.gallery-thumbs button[aria-pressed=true]{border:2px solid #237ecb;outline:none}.gallery-thumbs img{width:100%;height:100%;object-fit:contain}
+.gallery-caption{color:#60758a;text-align:center;font-size:11px}
+@media(max-width:1050px){.hero-grid{gap:25px}.product-stage{height:420px}.stage-drill{height:79%}.stage-kit img{height:90px}.product-card{grid-template-columns:1fr}.product-media{min-height:270px;border-right:none;border-bottom:1px solid #e2eaf1}.product-grid{grid-template-columns:1.35fr 1fr}.product-details{padding:22px}}
+@media(max-width:760px){.hero-grid{display:flex;flex-direction:column;gap:22px;padding-top:33px;padding-bottom:28px;min-height:0}.hero-copy{max-width:100%;width:100%}.hero-visual{min-height:0;width:100%;margin:0}.product-stage{height:360px;max-width:520px}.stage-drill{top:4%;width:88%;height:79%}.stage-kit{width:42%;right:10px;bottom:11px;padding:8px}.stage-kit img{height:85px}.stage-kit b{font-size:11px}.stage-kit span{font-size:9px}.stage-kicker{top:14px;left:14px;right:14px;font-size:8px}.stage-caption{bottom:12px;left:13px;font-size:9px}.hero-copy h1{font-size:43px}.hero-lead{font-size:15px}.hero-spec-row b{font-size:20px}.hero-spec-row span{padding:0 12px}.hero-price>strong{font-size:32px}.hero-mini-proof{margin-top:22px}.store-strip-inner{grid-template-columns:1fr 1fr;gap:16px;padding-top:20px;padding-bottom:20px}.store-strip-inner>div{border:0}.store-strip-inner strong{font-size:12px}.store-strip-inner small{font-size:10px}.strip-icon{width:31px;height:31px;font-size:17px}.product-grid{grid-template-columns:1fr}.product-media{min-height:280px}.catalog-coming{padding:23px}.feature-grid{gap:24px}.feature-image{min-height:320px}.feature{padding:40px 0}.catalog{padding-top:40px;padding-bottom:40px}.modal-gallery #gallery-main{height:210px}.gallery-thumbs button{width:46px;height:46px}}
+@media(max-width:370px){.hero-copy h1{font-size:37px}.product-stage{height:300px}.stage-kit img{height:65px}.hero-spec-row b{font-size:18px}.hero-spec-row span{padding:0 8px}}
+
 </style>
   
 </head>
@@ -77,64 +149,27 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow light"><span class="eyebrow-line"></span> АККУМУЛЯТОРНЫЙ ИНСТРУМЕНТ ДЛЯ ДОМА</div>
-          <h1 id="hero-heading">Инструмент для дома.<br><em>Всегда под рукой.</em></h1>
-          <p class="hero-lead">STEM MG 555 — аккумуляторный шуруповёрт для сборки мебели, небольшого ремонта и бытовых задач. Два аккумулятора, кейс и набор оснастки в комплекте.</p>
-          <div class="hero-price"><strong>8 500 ₸</strong><div><span>Ожидается поступление</span><small>Плановая цена следующей партии</small></div></div><div class="hero-buttons"><a class="button button-white" href="#catalog">Посмотреть шуруповёрт <span aria-hidden="true">→</span></a><a class="button button-ghost" href="#product">Характеристики <span aria-hidden="true">↓</span></a></div>
+          <h1 id="hero-heading">Шуруповёрт<br><em>STEM MG 555</em></h1>
+          <p class="hero-lead">Для сборки мебели, крепежа и мелкого ремонта. Два аккумулятора, кейс и оснастка уже в комплекте.</p>
+          <div class="hero-spec-row"><span><b>50 Н·м*</b>Крутящий момент</span><span><b>1680*</b>об/мин</span><span><b>2 АКБ</b>В комплекте</span></div><div class="hero-price"><strong>8 500 ₸</strong><div><span>Ожидается поступление</span><small>Плановая цена следующей партии</small></div></div><div class="hero-buttons"><a class="button button-white" href="#catalog">Перейти к товару <span aria-hidden="true">→</span></a><a class="button button-ghost" href="#product">Комплектация <span aria-hidden="true">↓</span></a></div>
           <div class="hero-mini-proof"><div class="mini-proof"><strong>79</strong><span>проданных MG 555</span></div><span class="proof-divider"></span><div class="mini-proof"><strong>4,9 <small>/ 5</small></strong><span>рейтинг на Kaspi*</span></div><span class="proof-divider"></span><div class="mini-proof"><strong>39</strong><span>отзывов*</span></div></div>
         </div>
-        <div class="hero-visual"><div class="hero-photo-frame" hidden><img data-real-photo src="photo_5373314016891050280_y.jpg" alt="Шуруповёрт из комплекта STEM MG 555 с открытым кейсом" decoding="async"></div>
-          <div class="hero-ring"></div><div class="hero-ring hero-ring-inner"></div><div class="hero-glow"></div>
-          <div class="spec-chip spec-chip-top"><span class="chip-icon">⚡</span><span><small>Заявленный момент</small><b>50 Н·м</b></span></div>
-          <div class="drill-illustration" role="img" aria-label="Схематичная иллюстрация аккумуляторного шуруповёрта STEM MG 555">
-            <svg viewBox="0 0 620 520" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <defs>
-                <linearGradient id="bodyGradient" x1="0" x2="1"><stop offset="0" stop-color="#193952"/><stop offset=".48" stop-color="#0d2338"/><stop offset="1" stop-color="#071423"/></linearGradient>
-                <linearGradient id="handleGradient" x1="0" x2="1"><stop offset="0" stop-color="#203e56"/><stop offset="1" stop-color="#071425"/></linearGradient>
-                <linearGradient id="blueGradient" x1="0" x2="1"><stop offset="0" stop-color="#2e97fa"/><stop offset="1" stop-color="#0961dd"/></linearGradient>
-                <filter id="drop"><feDropShadow dx="6" dy="22" stdDeviation="20" flood-color="#010914" flood-opacity=".5"/></filter>
-              </defs>
-              <g filter="url(#drop)" transform="translate(12,0) rotate(-11 315 285)">
-                <rect x="315" y="175" width="42" height="58" rx="11" fill="#162e42"/>
-                <path d="M356 182h54l25 25-25 25h-54z" fill="#203545" stroke="#4e6170" stroke-width="3"/>
-                <path d="M408 194h55v27h-55z" fill="#172a39" stroke="#597080" stroke-width="3"/>
-                <path d="M463 199h50v17h-50z" fill="#a0adba" stroke="#647989" stroke-width="3"/>
-                <path d="M511 204h65v7h-65z" fill="#c5d1da"/>
-                <path d="M135 158h219a31 31 0 0 1 31 31v58a31 31 0 0 1-31 31H125a28 28 0 0 1-28-28v-59a33 33 0 0 1 38-33z" fill="url(#bodyGradient)" stroke="#4d6578" stroke-width="4"/>
-                <path d="M111 175h253v17H105z" fill="url(#blueGradient)"/>
-                <path d="M98 239h285v12H99z" fill="#0a6adf"/>
-                <rect x="122" y="199" width="125" height="37" rx="6" fill="#0c1722" opacity=".5"/>
-                <text x="137" y="225" font-size="27" font-weight="900" fill="#eef7ff" font-family="Arial,sans-serif" letter-spacing="2">STEM</text>
-                <path d="M188 264h112l-18 145h-71z" fill="url(#handleGradient)" stroke="#4d6578" stroke-width="4"/>
-                <path d="M235 282h37l-12 102h-37z" fill="#142332"/>
-                <path d="M197 320h78" stroke="#1978dc" stroke-width="8"/>
-                <path d="M194 400h111v38H185z" fill="#102c47" stroke="#4a6375" stroke-width="4"/>
-                <path d="M172 434h145l20 29-22 13H179l-19-13z" fill="#0a1728" stroke="#59758b" stroke-width="4"/>
-                <path d="M174 440h143l14 15H166z" fill="url(#blueGradient)"/>
-                <rect x="302" y="266" width="40" height="13" rx="6" fill="#111e2c"/>
-                <path d="M338 178v68" stroke="#6d8291" stroke-width="7" stroke-dasharray="5 9"/>
-              </g>
-            </svg>
-          </div>
-          <div class="spec-chip spec-chip-bottom"><span class="chip-icon">◈</span><span><small>В комплекте</small><b>2 аккумулятора</b></span></div>
-          <div class="hero-product-name"><span class="product-name-line"></span> STEM MG 555 <span class="hero-product-index">01 / 01</span></div>
-          <p class="render-note" data-fallback-note>Схематичная иллюстрация • не фотография товара</p><p class="render-note real-photo-note" hidden>Реальное фото товара</p>
-        </div>
+        <div class="hero-visual"><div class="product-stage"><div class="stage-kicker"><span>STEM MG 555</span><span>ЭЛЕКТРОИНСТРУМЕНТЫ</span></div><div class="stage-floor"></div><img class="stage-drill" src="assets/mg555-drill.svg" alt="Шуруповёрт STEM MG 555 — реальное фото без фона" fetchpriority="high"><div class="stage-kit"><img src="assets/mg555-kit.svg" alt="Комплект в кейсе"><div><b>Полный комплект</b><span>2 аккумулятора и оснастка</span></div></div><div class="stage-caption">Фото реального товара</div></div></div>
       </div>
       <div class="hero-scroll">ЛИСТАЙТЕ ВНИЗ <span>↓</span></div>
     </section>
 
-    <section class="ticker" aria-label="Особенности бренда"><div class="ticker-inner"><span>Практичность <i>✳</i></span><span>Честные характеристики <i>✳</i></span><span>Разумная цена <i>✳</i></span><span>Помощь покупателю <i>✳</i></span><span>Практичность <i>✳</i></span></div></section>
-
+    <section class="ticker store-strip"><div class="container store-strip-inner"><div><span class="strip-icon">✓</span><div><strong>Полная комплектация</strong><small>Кейс, зарядка и оснастка</small></div></div><div><span class="strip-icon">▣</span><div><strong>Два аккумулятора</strong><small>Сменные батареи в наборе</small></div></div><div><span class="strip-icon">★</span><div><strong>4,9 из 5</strong><small>39 отзывов на Kaspi*</small></div></div><div><span class="strip-icon">?</span><div><strong>Помощь с выбором</strong><small><a href="#contact">Связаться со STEM</a></small></div></div></div></section>
     <section id="catalog" class="section catalog">
       <div class="container">
-        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> КАТАЛОГ STEM</div><h2>Инструменты для <span>ваших задач.</span></h2><p>Начинаем с одного продукта — и готовим новые категории техники для дома.</p></div><div class="heading-aside">01 <span>/</span> товаров представлено</div></div>
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> КАТАЛОГ STEM</div><h2>Каталог <span>инструментов</span></h2><p>Электроинструменты для ремонта и бытовых задач.</p></div><div class="heading-aside">1 <span>товар</span></div></div>
         <div class="filter-row" role="group" aria-label="Категории товаров"><button class="filter active" data-filter="all" aria-pressed="true">Все товары <span>01</span></button><button class="filter" data-filter="tools" aria-pressed="false">Электроинструменты</button><button class="filter" data-filter="home" aria-pressed="false">Для дома <span class="filter-soon">скоро</span></button><button class="filter" data-filter="accessories" aria-pressed="false">Аксессуары <span class="filter-soon">скоро</span></button></div>
         <div class="product-grid" id="product-grid">
           <article class="product-card" data-category="tools" data-search="stem mg 555 шуруповерт аккумуляторная дрель инструменты">
-            <div class="product-media"><div class="product-photo-frame" hidden><img data-real-photo src="photo_5373314016891050279_y.jpg" alt="Открытый кейс с шуруповёртом, аккумуляторами и оснасткой" decoding="async"></div><span class="product-badge">НОВОЕ ПОСТУПЛЕНИЕ ОЖИДАЕТСЯ</span><div class="product-art" aria-label="Схематичный силуэт шуруповёрта"><span class="tool-art-head"></span><span class="tool-art-handle"></span><span class="tool-art-battery"></span><span class="tool-art-tip"></span></div><div class="product-art-label" data-fallback-note>Иллюстрация продукта</div><div class="product-art-label real-photo-note" hidden>Реальное фото комплекта</div></div>
-            <div class="product-details"><div class="product-category">ЭЛЕКТРОИНСТРУМЕНТЫ <span class="product-rating">★ 4,9 <small>(39 отзывов*)</small></span></div><h3>Шуруповёрт STEM MG 555</h3><p>Два аккумулятора, кейс и набор принадлежностей для повседневных задач.</p><div class="product-specs"><span>50 Н·м*</span><span>1680 об/мин*</span><span>2 АКБ</span></div><div class="product-bottom"><div class="price-block"><strong>8 500 ₸</strong><small>плановая цена следующей партии</small></div><button class="button button-outline" id="product-details-button">Подробнее ↗</button></div></div>
+            <div class="product-media"><span class="product-badge">ОЖИДАЕТСЯ ПОСТУПЛЕНИЕ</span><img class="catalog-drill" src="assets/mg555-drill.svg" alt="Шуруповёрт STEM MG 555"><img class="catalog-kit" src="assets/mg555-kit.svg" alt="Кейс с принадлежностями"><button type="button" class="photo-cta" id="catalog-photo-button">⊕ Все фото</button></div>
+            <div class="product-details"><div class="product-category">ЭЛЕКТРОИНСТРУМЕНТЫ <span class="product-rating">★ 4,9 <small>(39 отзывов*)</small></span></div><h3>Шуруповёрт STEM MG 555</h3><p>Два аккумулятора, кейс и набор принадлежностей для повседневных задач.</p><div class="product-specs"><span>50 Н·м*</span><span>1680 об/мин*</span><span>2 АКБ</span></div><div class="product-bottom"><div class="price-block"><strong>8 500 ₸</strong><small>плановая цена следующей партии</small></div><button class="button button-primary" id="product-details-button">Подробнее о товаре →</button></div></div>
           </article>
-          <div class="catalog-coming" data-category="all"><div class="coming-graphic"><span>＋</span><span>◯</span><span>◇</span></div><span class="coming-label">STEM / NEXT</span><h3>Больше полезной техники — впереди.</h3><p>Сейчас мы развиваем первую категорию. Новые товары появятся после отбора и проверки.</p><a href="#about">Подробнее о бренде <span>↗</span></a></div>
+          <div class="catalog-coming" data-category="all"><span class="coming-label">ПОМОЩЬ С ВЫБОРОМ</span><h3>Подойдёт ли вам MG 555?</h3><p>Для сборки мебели, работы с подходящим крепежом и небольшого ремонта. Если сомневаетесь, напишите нам — поможем разобраться.</p><div class="help-uses"><span>Сборка мебели</span><span>Домашний ремонт</span><span>Крепёж</span></div><a href="#contact">Задать вопрос →</a><a class="help-secondary" href="#product">Смотреть комплектацию</a></div>
         </div>
         <p class="catalog-footnote">* Рейтинг и количество отзывов — исторические данные Kaspi. Технические характеристики заявлены брендом и требуют проверки по документации производителя. Цена 8 500 ₸ — план, не действующая оферта.</p>
       </div>
@@ -142,9 +177,9 @@
 
     <section class="value-band" id="why"><div class="container"><div class="eyebrow light"><span class="eyebrow-line"></span> ПОЧЕМУ STEM</div><div class="value-grid"><div><span class="value-index">01</span><div class="value-icon">↗</div><h3>Для реальных задач</h3><p>Показываем понятные сценарии применения, а не обещаем лишнего.</p></div><div><span class="value-index">02</span><div class="value-icon">◎</div><h3>Без переплаты</h3><p>Ставим практичность и разумную стоимость в основу выбора.</p></div><div><span class="value-index">03</span><div class="value-icon">✳</div><h3>Всё необходимое</h3><p>Понятная комплектация и подробная информация о товаре.</p></div><div><span class="value-index">04</span><div class="value-icon">＋</div><h3>Мы на связи</h3><p>Развиваем инструкции и поддержку до и после покупки.</p></div></div></div></section>
 
-    <section class="section feature" id="product"><div class="container feature-grid"><div class="feature-image"><div class="feature-photo-frame" hidden><img data-real-photo src="photo_5296587359610676925_y.jpg" alt="Шуруповёрт, два аккумулятора, зарядка и принадлежности в кейсе" decoding="async"></div><div class="feature-surface"><span class="feature-cross">+</span><div class="feature-mono">MG<br>555<span>.</span></div><span class="feature-outline">STEM / 001</span></div><span class="feature-image-note">Создан для домашних задач.</span></div><div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ЗНАКОМЬТЕСЬ С ПЕРВЫМ ПРОДУКТОМ</div><h2>Один инструмент.<br><span>Много планов.</span></h2><p>Собрать мебель, закрепить домашние принадлежности, выполнить небольшой ремонт — STEM MG 555 задуман для задач, с которыми мы сталкиваемся каждый день.</p><div class="feature-stats"><div><strong>50 <small>Н·м</small></strong><span>заявленный момент</span></div><div><strong>1680</strong><span>заявленные об/мин</span></div><div><strong>2 <small>шт.</small></strong><span>аккумулятора</span></div></div><button class="button button-primary" id="feature-details-button">О продукте подробнее <span>↗</span></button><p class="microcopy">Инструмент предназначен для задач, подходящих его подтверждённым характеристикам. Проверяйте материал и оснастку перед работой.</p></div></div></section>
+    <section class="section feature" id="product"><div class="container feature-grid"><div class="feature-image"><div class="kit-label"><strong>MG 555</strong><span>Комплект в кейсе</span></div><img class="feature-kit" src="assets/mg555-kit.svg" alt="Открытый кейс со всеми принадлежностями"><button class="photo-cta feature-photo-btn" id="feature-photo-button" type="button">⊕ Фото комплекта</button></div><div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span> ЧТО ВХОДИТ В КОМПЛЕКТ</div><h2>Всё необходимое<br><span>в одном кейсе.</span></h2><p>Шуруповёрт, сменные аккумуляторы, зарядное устройство и оснастка для различных бытовых задач. Комплект удобно хранить и переносить.</p><div class="feature-stats"><div><strong>50 <small>Н·м</small></strong><span>заявленный момент</span></div><div><strong>1680</strong><span>заявленные об/мин</span></div><div><strong>2 <small>шт.</small></strong><span>аккумулятора</span></div></div><div class="kit-checklist"><span>✓ Шуруповёрт</span><span>✓ 2 аккумулятора</span><span>✓ Зарядное устройство</span><span>✓ Биты и свёрла</span><span>✓ Гибкий удлинитель</span><span>✓ Кейс</span></div><button class="button button-primary" id="feature-details-button">Все характеристики <span>↗</span></button><p class="microcopy">Инструмент предназначен для задач, подходящих его подтверждённым характеристикам. Проверяйте материал и оснастку перед работой.</p></div></div></section>
 
-    <section class="reviews-section"><div class="container reviews-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> ОПЫТ ПЕРВЫХ ПОКУПАТЕЛЕЙ</div><h2>За цифрами —<br><span>реальные покупки.</span></h2><p>Первую партию MG 555 приобрели покупатели на Kaspi. Мы используем обратную связь, чтобы улучшать продукцию и сервис.</p></div><div class="review-metrics"><div><strong>79</strong><span>проданных единиц</span></div><div><strong>4,9 <small>★</small></strong><span>исторический рейтинг Kaspi</span></div><div><strong>39</strong><span>отзывов на момент фиксации</span></div></div></div></section>
+    <section class="reviews-section"><div class="container reviews-inner"><div><div class="eyebrow"><span class="eyebrow-line"></span> ОПЫТ ПЕРВЫХ ПОКУПАТЕЛЕЙ</div><h2>Отзывы <span>покупателей</span></h2><p>Исторические показатели продаж и рейтинга MG 555 на Kaspi. Мы используем обратную связь, чтобы улучшать качество продукции и обслуживание.</p></div><div class="review-metrics"><div><strong>79</strong><span>проданных единиц</span></div><div><strong>4,9 <small>★</small></strong><span>исторический рейтинг Kaspi</span></div><div><strong>39</strong><span>отзывов на момент фиксации</span></div></div></div></section>
 
     <section class="section about" id="about"><div class="container about-grid"><div><div class="eyebrow"><span class="eyebrow-line"></span> О БРЕНДЕ</div><h2>Всегда готов.<br><span>Всегда под рукой.</span></h2></div><div><p class="about-lead">STEM — развивающийся в Казахстане бренд практичной техники для повседневной жизни.</p><p>Мы начали с аккумуляторного шуруповёрта и стремимся создавать понятные предложения для домашних задач. Наши ориентиры — доступность, простота, полезность и внимательное отношение к покупателю.</p><a class="text-link" href="https://www.instagram.com/stem._.tech/" target="_blank" rel="noopener noreferrer">Наш Instagram <span>↗</span></a></div></div></section>
 
@@ -160,7 +195,7 @@
     <div class="drawer-footer" id="cart-footer" hidden><div class="summary-line"><span>Сумма товаров</span><strong id="cart-total">0 ₸</strong></div><div class="demo-warning"><strong>Демонстрационный режим.</strong> Заказы не отправляются продавцу, товары сейчас не продаются.</div><button id="checkout-trigger" class="button button-primary button-full">Посмотреть оформление заказа →</button></div>
   </aside>
 
-  <dialog id="product-dialog" class="modal product-modal"><button class="close-button modal-close" data-close="product-dialog" aria-label="Закрыть">×</button><div class="modal-product-media"><div class="modal-gallery" hidden><img id="gallery-main" alt="Фото комплекта STEM MG 555"><div class="gallery-thumbs" aria-label="Фотографии товара"></div><p class="gallery-caption">Фотографии реального товара</p></div><div class="modal-mono">MG 555<span>.</span></div><span data-fallback-note>Иллюстрация вместо предметной фотографии</span></div><div class="modal-product-body"><div class="eyebrow"><span class="eyebrow-line"></span> ЭЛЕКТРОИНСТРУМЕНТЫ</div><h2>Шуруповёрт STEM MG 555</h2><p class="modal-lead">Практичный набор для домашних задач. Две батареи, кейс и дополнительные принадлежности.</p><div class="product-facts"><div><span>Крутящий момент*</span><strong>50 Н·м</strong></div><div><span>Макс. скорость*</span><strong>1680 об/мин</strong></div><div><span>Аккумуляторы</span><strong>2 шт.</strong></div><div><span>Ударный режим</span><strong>Заявлен</strong></div><div><span>Комплектация</span><strong>Кейс, зарядка, биты, принадлежности</strong></div></div><div class="availability"><span class="availability-pulse"></span> Ожидаем поступление. Продажи приостановлены.</div><div class="modal-buy"><div><strong>8 500 ₸</strong><small>плановая цена новой партии</small></div><button class="button button-primary" id="demo-add">Добавить в корзину (демо)</button></div><p class="fineprint">* Характеристики — по данным бренда, независимых замеров не проводилось. Демо-корзина не означает возможность заказа.</p></div></dialog>
+  <dialog id="product-dialog" class="modal product-modal"><button class="close-button modal-close" data-close="product-dialog" aria-label="Закрыть">×</button><div class="modal-product-media"><div class="modal-gallery"><img id="gallery-main" src="assets/mg555-drill.svg" alt="Шуруповёрт MG 555"><div class="gallery-thumbs" aria-label="Фотографии товара"></div><p class="gallery-caption">Реальные фотографии товара и комплектации</p></div></div><div class="modal-product-body"><div class="eyebrow"><span class="eyebrow-line"></span> ЭЛЕКТРОИНСТРУМЕНТЫ</div><h2>Шуруповёрт STEM MG 555</h2><p class="modal-lead">Практичный набор для домашних задач. Две батареи, кейс и дополнительные принадлежности.</p><div class="product-facts"><div><span>Крутящий момент*</span><strong>50 Н·м</strong></div><div><span>Макс. скорость*</span><strong>1680 об/мин</strong></div><div><span>Аккумуляторы</span><strong>2 шт.</strong></div><div><span>Ударный режим</span><strong>Заявлен</strong></div><div><span>Комплектация</span><strong>Кейс, зарядка, биты, принадлежности</strong></div></div><div class="availability"><span class="availability-pulse"></span> Ожидаем поступление. Продажи приостановлены.</div><div class="modal-buy"><div><strong>8 500 ₸</strong><small>плановая цена новой партии</small></div><button class="button button-primary" id="demo-add">Добавить в корзину (демо)</button></div><p class="fineprint">* Характеристики — по данным бренда, независимых замеров не проводилось. Демо-корзина не означает возможность заказа.</p></div></dialog>
 
   <dialog id="checkout-dialog" class="modal checkout-modal"><button class="close-button modal-close" data-close="checkout-dialog" aria-label="Закрыть">×</button><span class="eyebrow"><span class="eyebrow-line"></span> ДЕМОНСТРАЦИЯ ОФОРМЛЕНИЯ</span><h2>Оформление заказа</h2><div class="checkout-warning">Это прототип. Не вводите настоящие персональные данные: заявки не отправляются и оплата не производится.</div><form id="checkout-form"><label>Имя покупателя<input value="Тестовый покупатель" readonly></label><label>Город<input value="Алматы (демо)" readonly></label><label>Телефон<input value="+7 XXX XXX XX XX (демо)" readonly></label><label>Способ доставки<select disabled><option>Доставка — будет подключена</option></select></label><div class="summary-line"><span>Сумма (демо)</span><strong id="checkout-total">0 ₸</strong></div><button class="button button-primary button-full" type="submit">Завершить демонстрационный заказ</button></form></dialog>
   <dialog id="success-dialog" class="modal success-modal"><div class="success-icon">✓</div><h2>Так будет выглядеть оформление!</h2><p>Демонстрация завершена. Реальный заказ не создавался и продавцу не отправлялся.</p><button class="button button-primary" data-close="success-dialog">Понятно</button></dialog>
@@ -428,23 +463,12 @@
 </script>
 <script>
 (function(){
- const photos=[{src:"photo_5373314016891050280_y.jpg",alt:"Шуруповёрт рядом с открытым кейсом"},{src:"photo_5373314016891050279_y.jpg",alt:"Комплект в открытом кейсе, вид сверху"},{src:"photo_5296587359610676925_y.jpg",alt:"Оснастка, два аккумулятора и зарядное устройство"}];
- function showReal(img){const frame=img.parentElement;const box=frame.parentElement;if(!img.naturalWidth)return;frame.hidden=false;box.classList.add("has-real-photo");box.querySelectorAll("[data-fallback-note]").forEach(el=>el.hidden=true);box.querySelectorAll(".real-photo-note").forEach(el=>el.hidden=false);}
- function setupPhotos(){
-   const candidates=src=>[src,src.replace(/\.webp$/,".jpg"),src.replace(/\.webp$/,".jpeg"),src.replace(/\.webp$/,".png")];
-   const resolvePhoto=async item=>{for(const src of candidates(item.src)){const found=await new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(true);im.onerror=()=>resolve(false);im.src=src;});if(found)return {...item,src};}return null;};
-   const resolved=Promise.all(photos.map(resolvePhoto));
-   document.querySelectorAll("img[data-real-photo]").forEach(img=>{const original=img.getAttribute("src");const i=photos.findIndex(item=>item.src===original);if(i<0)return;resolved.then(items=>{if(!items[i])return;img.addEventListener("load",()=>showReal(img),{once:true});img.src=items[i].src;if(img.complete&&img.naturalWidth)showReal(img);});});
-   const gallery=document.querySelector(".modal-gallery"), main=document.getElementById("gallery-main"), thumbs=document.querySelector(".gallery-thumbs");
-   if(!gallery||!main||!thumbs)return;
-   const ready=[];
-   const setPhoto=(item,button)=>{main.src=item.src;main.alt=item.alt;thumbs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));};
-   resolved.then(items=>{
-     items.filter(Boolean).forEach(item=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label",item.alt);b.setAttribute("aria-pressed","false");const i=new Image();i.src=item.src;i.alt="";b.appendChild(i);thumbs.appendChild(b);ready.push([item,b]);b.addEventListener("click",()=>setPhoto(item,b));});
-     if(ready.length){setPhoto(...ready[0]);gallery.hidden=false;const box=gallery.parentElement;box.classList.add("has-real-photo");box.querySelectorAll("[data-fallback-note]").forEach(el=>el.hidden=true);}
-   });
- }
- if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",setupPhotos);else setupPhotos();
+ const photos=[["assets/mg555-drill.svg","Шуруповёрт"],["assets/mg555-kit.svg","Комплект в кейсе"],["photo_5373314016891050280_y.jpg","Оригинальное фото инструмента"],["photo_5373314016891050279_y.jpg","Оригинальное фото комплектации"],["photo_5296587359610676925_y.jpg","Подробное фото набора"]];
+ const main=document.getElementById("gallery-main"),thumbs=document.querySelector(".gallery-thumbs");
+ function select(i){main.src=photos[i][0];main.alt=photos[i][1];[...thumbs.children].forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));}
+ photos.forEach(([src,label],i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-label",label);b.setAttribute("aria-pressed",String(i===0));const im=new Image();im.src=src;im.alt="";b.appendChild(im);b.addEventListener("click",()=>select(i));thumbs.appendChild(b);});
+ document.getElementById("catalog-photo-button").addEventListener("click",()=>{select(0);document.getElementById("product-dialog").showModal();});
+ document.getElementById("feature-photo-button").addEventListener("click",()=>{select(1);document.getElementById("product-dialog").showModal();});
 })();
 </script>
 </body>
